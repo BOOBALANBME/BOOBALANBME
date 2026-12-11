@@ -1,28 +1,9 @@
-name: Generate contribution snake
+<div align="center">
+  <img height="180"
+       src="https://github-readme-stats.vercel.app/api?username=BOOBALANBME&show_icons=true&theme=tokyonight&hide_border=true"
+       alt="GitHub Stats" />
 
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate snake animation
-        uses: Platane/snk@v3
-        with:
-          github_user_name: BOOBALANBME
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - name: Publish snake animation
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  <img height="180"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOOBALANBME&layout=compact&theme=tokyonight&hide_border=true"
+       alt="Top Languages" />
+</div>
