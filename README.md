@@ -13,25 +13,28 @@
 
 ## 👨‍💻 About Me
 
-<table>
-  <tr>
-    <td width="32%" align="center" valign="middle">
-      <img src="./assets/profile.png" width="230" alt="Boobalan S. professional portrait" />
-      <br /><sub><b>Boobalan S.</b></sub>
-    </td>
-    <td valign="middle">
-      <p>Hi! I'm <b>Boobalan S.</b>, a Biomedical Engineering student from Karur, Tamil Nadu, India.</p>
-      <ul>
-        <li>🎓 B.E. Biomedical Engineering, V.S.B. Engineering College, Karur (2023–2027)</li>
-        <li>📊 CGPA: <b>8.17</b></li>
-        <li>💻 Learning and building with Java, SQL, HTML, CSS and JavaScript</li>
-        <li>🏥 Interested in biomedical equipment, healthcare technology, medical device quality and software development</li>
-        <li>🔬 Internship exposure to equipment testing, calibration, maintenance and troubleshooting</li>
-        <li>🎯 Open to fresher opportunities in Biomedical Engineering and entry-level IT/software roles</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+
+<h2 align="center">👨‍💻 About Me</h2>
+
+<p align="center">
+  <img src="./profile.png"
+       width="180"
+       alt="Boobalan S. professional portrait" />
+</p>
+
+<h3 align="center">Hi! I'm Boobalan S.</h3>
+
+<p align="center">
+  Biomedical Engineering Student | Healthcare Technology | Software Development
+</p>
+
+- 🎓 B.E. Biomedical Engineering, V.S.B. Engineering College, Karur (2023–2027)
+- 📊 CGPA: 8.17
+- 💻 Learning Java, SQL, HTML, CSS and JavaScript
+- 🏥 Interested in biomedical equipment and healthcare technology
+- 🔬 Internship exposure to testing, calibration, maintenance and troubleshooting
+- 🎯 Open to Biomedical Engineering and entry-level IT opportunities
+
 
 ## 🛠️ Tech Stack & Skills
 
