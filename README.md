@@ -1,12 +1,18 @@
 <!-- Animated GitHub Profile README | BOOBALANBME -->
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2B,45:123B5D,100:00BFA6&height=220&section=header&text=Boobalan%20S.&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Biomedical%20Engineering%20%7C%20Healthcare%20Technology%20%7C%20Software&descAlignY=58&descSize=16" width="100%" alt="Animated Boobalan S. profile banner" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00BFA6&center=true&vCenter=true&width=850&lines=Biomedical+Engineering+Student;Exploring+Healthcare+Technology+%26+Software;Java+%7C+SQL+%7C+HTML+%7C+CSS+%7C+JavaScript;Medical+Equipment+Testing+%7C+Calibration+%7C+Maintenance" alt="Animated typing introduction" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Boobalan%20S.&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
-  <br />
-  <img src="https://komarev.com/ghpvc/?username=BOOBALANBME&style=for-the-badge&color=0e8a78" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/BOOBALANBME?style=for-the-badge&color=123B5D&label=GitHub%20Followers" alt="GitHub followers" />
+<img src="./profile.png"
+     width="150"
+     alt="Boobalan S."
+     style="border-radius:50%;" />
+
+<h2>Biomedical Engineer</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=20C997&center=true&vCenter=true&width=650&lines=Biomedical+Engineering+Student;Healthcare+Technology+Enthusiast;Java+%7C+SQL+%7C+Web+Development;Building+Technology+for+Healthcare" />
+
 </div>
 
 ---
